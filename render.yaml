@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: aurum-jewellery-store
+    runtime: python
+    plan: free
+    buildCommand: python -m compileall backend database
+    startCommand: python run.py
+    healthCheckPath: /api/categories
+    autoDeploy: true

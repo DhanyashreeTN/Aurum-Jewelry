@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode/
+.idea/
+*.log
+# Runtime database and admin-uploaded files are local data; the app seeds its DB on first boot.
+database/store.db
+uploads/*
+!uploads/.gitkeep
